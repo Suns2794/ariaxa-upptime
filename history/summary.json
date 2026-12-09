@@ -4,15 +4,15 @@
     "url": "https://ariaxa.com/app-project/",
     "icon": "https://icons.duckduckgo.com/ip3/ariaxa.com.ico",
     "slug": "ariaxa-apps",
-    "status": "down",
+    "status": "up",
     "uptime": "99.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.45%",
     "time": 500,
-    "timeDay": 567,
-    "timeWeek": 535,
+    "timeDay": 579,
+    "timeWeek": 537,
     "timeMonth": 555,
     "timeYear": 500,
     "dailyMinutesDown": {
@@ -33,7 +33,7 @@
       "2026-10-06": 170,
       "2026-10-23": 273,
       "2026-10-22": 592,
-      "2026-12-09": 0
+      "2026-12-09": 5
     }
   }
 ]
