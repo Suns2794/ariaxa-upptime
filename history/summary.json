@@ -6,13 +6,13 @@
     "slug": "ariaxa-apps",
     "status": "up",
     "uptime": "99.73%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.45%",
     "time": 500,
-    "timeDay": 572,
-    "timeWeek": 540,
+    "timeDay": 603,
+    "timeWeek": 539,
     "timeMonth": 556,
     "timeYear": 500,
     "dailyMinutesDown": {
@@ -32,8 +32,7 @@
       "2026-09-24": 44,
       "2026-10-06": 170,
       "2026-10-23": 273,
-      "2026-10-22": 592,
-      "2026-12-09": 5
+      "2026-10-22": 592
     }
   }
 ]
